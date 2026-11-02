@@ -6,7 +6,7 @@ A managed binding to SwiftUI.
 [![.github/workflows/build.yml](https://github.com/chkn/Xamarin.SwiftUI/actions/workflows/build.yml/badge.svg)](https://github.com/chkn/Xamarin.SwiftUI/actions/workflows/build.yml)
 
 ## Project Status:
-✅ **Active**.
+On hold indefinitely.
 
 Xamarin.SwiftUI provides a managed binding to Apple's next-generation [SwiftUI](https://developer.apple.com/documentation/swiftui) toolkit. Using your favourite .NET language, you should be able to create SwiftUI apps. However, only a handful of APIs are currently bound. [Work is ongoing](https://github.com/chkn/Xamarin.SwiftUI/tree/swift-parser2) on a binding generator to automatically cover the entire API surface.
 
